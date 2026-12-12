@@ -1,0 +1,43 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+-encoding
+'UTF-8'
+-protected
+--release
+26
+-sourcepath
+'Z:/PT413/Apex_Jorolan/src/main/java;Z:/PT413/Apex_Jorolan/target/generated-sources/annotations'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'Z:/PT413/Apex_Jorolan/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'Apex_Jorolan 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'Apex_Jorolan 1.0-SNAPSHOT API'
+com.mycompany.apex_jorolan
+Z:\PT413\Apex_Jorolan\src\main\java = 1790463239341
+Z:\PT413\Apex_Jorolan\target\generated-sources\annotations = 1790463287762
+Z:\PT413\Apex_Jorolan\target\reports\apidocs\allclasses-index.html = 1790463298901
+Z:\PT413\Apex_Jorolan\target\reports\apidocs\allpackages-index.html = 1790463298916
+Z:\PT413\Apex_Jorolan\target\reports\apidocs\element-list = 1790463298698
+Z:\PT413\Apex_Jorolan\target\reports\apidocs\help-doc.html = 1790463299041
+Z:\PT413\Apex_Jorolan\target\reports\apidocs\index-all.html = 1790463298994
+Z:\PT413\Apex_Jorolan\target\reports\apidocs\index.html = 1790463299025
+Z:\PT413\Apex_Jorolan\target\reports\apidocs\member-search-index.js = 1790463298963
+Z:\PT413\Apex_Jorolan\target\reports\apidocs\module-search-index.js = 1790463298932
+Z:\PT413\Apex_Jorolan\target\reports\apidocs\overview-tree.html = 1790463298869
+Z:\PT413\Apex_Jorolan\target\reports\apidocs\package-search-index.js = 1790463298947
+Z:\PT413\Apex_Jorolan\target\reports\apidocs\search.html = 1790463299010
+Z:\PT413\Apex_Jorolan\target\reports\apidocs\tag-search-index.js = 1790463298979
+Z:\PT413\Apex_Jorolan\target\reports\apidocs\type-search-index.js = 1790463298947
